@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary       # The driver for PostgreSQL
+alembic               # For Database Migrations
+pydantic-settings     # For managing environment variables
+python-multipart      # For file uploads
+PyPDF2                # For page counting
+python-jose[cryptography]  # For JWT Authentication
+passlib[bcrypt]       # For hashing passwords
+minio                 # For talking to the Storage Server

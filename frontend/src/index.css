@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional: Make the background slightly grey by default for better contrast */
+body {
+  background-color: #f8fafc;
+}
